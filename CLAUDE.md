@@ -12,17 +12,14 @@ Arcade Vault es una plataforma para jugar online y competir por la mayor cantida
 
 Las funcionalidades se construyen partiendo de una especificación, con las skills `/spec` y `/spec-impl` de [Klerith/fernando-skills](https://github.com/Klerith/fernando-skills): primero se escribe la especificación y luego se implementa a partir de ella. Si esas skills no están disponibles en la sesión, se instalan con `npx skills@latest add Klerith/fernando-skills`.
 
-## Comandos
-
-```bash
-npm run dev     # servidor de desarrollo en http://localhost:3000
-npm run build   # build de producción
-npm run start   # sirve el build de producción
-npm run lint    # ESLint (flat config); un solo archivo: npm run lint -- app/page.tsx
 
 # Comprobación de tipos. Primero typegen: genera los tipos globales de rutas (LayoutProps, PageProps)
 npx next typegen && npx tsc --noEmit
 ```
+
+## skills 
+Usa siempre el  /frontend-design para crear interfaz de usuario
+
 
 No hay ningún framework de tests ni script de tests configurado.
 

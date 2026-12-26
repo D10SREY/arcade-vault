@@ -14,4 +14,10 @@ https://github.com/Klerith/fernando-skills
 ```bash
 npx skills@latest add Klerith/fernando-skills
 ```
-## Hola 
+## Comandos
+
+```bash
+npm run dev     # servidor de desarrollo en http://localhost:3000
+npm run build   # build de producción
+npm run start   # sirve el build de producción
+npm run lint    # ESLint (flat config); un solo archivo: npm run lint -- app/page.tsx
