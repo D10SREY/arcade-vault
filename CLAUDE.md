@@ -17,6 +17,10 @@ Las funcionalidades se construyen partiendo de una especificación, con las skil
 npx next typegen && npx tsc --noEmit
 ```
 
+## skills 
+Usa siempre el  /frontend-design para crear interfaz de usuario
+
+
 No hay ningún framework de tests ni script de tests configurado.
 
 ## Arquitectura
